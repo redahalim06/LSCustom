@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LS Custom, réparation et custom de trottinettes à Sartrouville</title>
+  <meta name="description" content="Réparation, custom et prépa de trottinettes toutes marques à Sartrouville.">
+  <!-- À retirer le jour du lancement : empêche Google d'afficher le site -->
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#161618">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="LS Custom, réparation et custom de trottinettes à Sartrouville">
+  <meta property="og:description" content="Réparation, custom et prépa de trottinettes toutes marques à Sartrouville.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/sections.css">
+  <link rel="preload" href="assets/img/accueil.webp" as="image" media="(min-width: 761px)">
+  <link rel="preload" href="assets/img/accueil-mobile.webp" as="image" media="(max-width: 760px)">
+</head>
+<body>
+  <a class="evitement" href="#contenu">Aller au contenu</a>
+
+  <header class="entete" data-entete>
+    <div class="conteneur entete__barre">
+      <a class="logo" href="#accueil">LS CUSTOM</a>
+      <button class="entete__menu" type="button" aria-expanded="false" aria-controls="navigation" data-menu>Menu</button>
+      <nav class="entete__nav" id="navigation" aria-label="Menu principal">
+        <a href="#tarifs">Tarifs</a>
+        <a href="#realisations">Réalisations</a>
+        <a href="#avis">Avis</a>
+        <a href="#rendez-vous">Rendez-vous</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu">
+
+    <!-- 1. Accueil -->
+    <section class="accueil" id="accueil" data-accueil>
+      <picture>
+        <source media="(max-width: 760px)" srcset="assets/img/accueil-mobile.webp">
+        <img class="accueil__image" src="assets/img/accueil.webp" width="2080" height="1240" alt="Trottinette électrique noire et cuivre dans un garage, sous l'enseigne lumineuse LS Custom">
+      </picture>
+      <div class="conteneur accueil__texte">
+        <h1><span>Tu viens en épave,</span> <span>tu repars en bécane.</span></h1>
+        <p>Réparation, custom et prépa de trottinettes toutes marques, à Sartrouville.</p>
+        <div class="accueil__actions">
+          <a class="bouton bouton--clair" href="#rendez-vous">Prendre rendez-vous</a>
+          <a class="accueil__tel" href="tel:+33659276603">06 59 27 66 03</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Montage au scroll -->
+    <section class="montage" aria-label="De l'épave à la bécane" data-montage>
+      <div class="montage__cadre">
+        <canvas class="montage__image" role="img" aria-label="Les pièces d'une trottinette s'assemblent jusqu'à former une machine complète" data-montage-image></canvas>
+        <div class="conteneur montage__textes">
+          <p data-montage-texte>Elle arrive en pièces.</p>
+          <p data-montage-texte>On répare, on remonte, on règle.</p>
+          <p data-montage-texte>Elle repart en bécane.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Tarifs -->
+    <section class="section" id="tarifs">
+      <div class="conteneur tarifs">
+        <div class="tarifs__visuel">
+          <canvas width="900" height="972" role="img" aria-label="Trottinette complète" data-zoom></canvas>
+        </div>
+        <div class="tarifs__choix">
+          <h2>Choisis, on s'occupe du reste.</h2>
+          <p class="discret">Prix d'exemple en attendant les vrais, pièces non comprises.</p>
+          <div class="pastilles" role="group" aria-label="Catégories de réparations" data-categories></div>
+          <ul class="lignes" data-prestations></ul>
+          <div class="tarifs__bas">
+            <p class="total" aria-live="polite"><span data-total-texte>Rien de sélectionné</span><strong data-total>0 €</strong></p>
+            <a class="bouton" href="#rendez-vous">Réserver avec cette liste</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Explique ton problème -->
+    <section class="section section--serree" id="probleme">
+      <div class="conteneur">
+        <div class="probleme" data-apparition>
+          <div class="probleme__intro">
+            <h2>Tu ne sais pas ce qu'elle a ?</h2>
+            <p class="discret">Explique avec tes mots. L'atelier trouve la panne, et ta demande de rendez-vous se remplit toute seule.</p>
+          </div>
+          <div class="probleme__saisie">
+            <div class="pastilles" role="group" aria-label="Problèmes fréquents" data-symptomes></div>
+            <label class="champ">
+              <span>Raconte ce qui se passe</span>
+              <textarea rows="4" maxlength="1000" placeholder="Depuis hier, elle s'allume mais elle n'avance plus" data-probleme></textarea>
+            </label>
+            <div class="probleme__bas">
+              <div class="photo">
+                <label class="bouton bouton--contour">
+                  <input class="invisible" type="file" accept="image/*" data-photo>
+                  <span data-photo-texte>Ajouter une photo</span>
+                </label>
+                <img alt="Aperçu de ta photo" hidden data-photo-apercu>
+                <button class="lien" type="button" hidden data-photo-retirer>Retirer</button>
+              </div>
+              <a class="bouton" href="#rendez-vous">Continuer vers le rendez-vous</a>
+            </div>
+            <p class="erreur" role="alert" data-photo-erreur></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Réalisations -->
+    <section class="section section--blanche" id="realisations">
+      <div class="conteneur">
+        <div class="titre-double" data-apparition>
+          <h2>Sorties de l'atelier</h2>
+          <p class="discret">Images 3D d'illustration, à remplacer par les photos de ses vraies réparations.</p>
+        </div>
+        <div class="galerie" data-galerie></div>
+      </div>
+    </section>
+
+    <!-- 6. Avis -->
+    <section class="section" id="avis">
+      <div class="conteneur avis" data-apparition>
+        <div>
+          <h2>Ce qu'ils en disent</h2>
+          <button class="bouton bouton--contour" type="button" data-avis-ouvrir>Laisser un avis</button>
+        </div>
+        <div data-avis-liste></div>
+      </div>
+    </section>
+
+    <!-- 7. Rendez-vous -->
+    <section class="section section--sombre" id="rendez-vous">
+      <div class="conteneur rdv">
+        <div class="rdv__intro">
+          <h2>On te garde une place.</h2>
+          <p>Envoie ta demande, l'atelier te confirme le créneau et le prix. Rien à payer en ligne.</p>
+          <p>Sartrouville<br>[Horaires à compléter]</p>
+          <a class="rdv__tel" href="tel:+33659276603">06 59 27 66 03</a>
+        </div>
+        <div>
+          <form class="rdv__formulaire" novalidate data-rdv>
+            <div class="rdv__liste"><span>Ta liste</span><p data-rdv-liste></p></div>
+            <div class="rdv__ligne">
+              <label class="champ">
+                <span>Ta trottinette</span>
+                <input name="modele" type="text" maxlength="80" placeholder="Marque et modèle" required aria-describedby="erreur-modele">
+                <span class="erreur" id="erreur-modele"></span>
+              </label>
+              <label class="champ">
+                <span>Ton téléphone</span>
+                <input name="telephone" type="tel" autocomplete="tel" maxlength="20" placeholder="06 00 00 00 00" required aria-describedby="erreur-telephone">
+                <span class="erreur" id="erreur-telephone"></span>
+              </label>
+            </div>
+            <div class="rdv__ligne">
+              <fieldset><legend>Jour</legend><div class="choix choix--jours" data-jours></div></fieldset>
+              <fieldset><legend>Moment</legend><div class="choix choix--moments" data-moments></div></fieldset>
+            </div>
+            <label class="champ">
+              <span>Le problème</span>
+              <textarea name="probleme" rows="2" maxlength="1000" placeholder="Elle s'allume mais n'avance plus" aria-describedby="erreur-probleme" data-rdv-probleme></textarea>
+              <span class="erreur" id="erreur-probleme"></span>
+            </label>
+            <p class="rdv__info">Tes informations servent seulement à préparer ton rendez-vous. <a href="confidentialite.html">En savoir plus</a></p>
+            <button class="bouton bouton--clair" type="submit">Envoyer ma demande</button>
+          </form>
+          <div class="rdv__merci" tabindex="-1" hidden data-rdv-merci>
+            <h3>Ta demande est prête</h3>
+            <dl data-rdv-recap></dl>
+            <p>Ce site est une démonstration : rien n'a été envoyé à l'atelier.</p>
+            <button class="bouton bouton--contour-clair" type="button" data-rdv-recommencer>Faire une autre demande</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pied">
+    <div class="conteneur">
+      <div class="pied__colonnes">
+        <div class="pied__marque">
+          <p class="logo">LS CUSTOM</p>
+          <p>Tu viens en épave,<br>tu repars en bécane.</p>
+        </div>
+        <nav aria-labelledby="pied-site">
+          <h2 id="pied-site">Le site</h2>
+          <ul>
+            <li><a href="#tarifs">Tarifs</a></li>
+            <li><a href="#probleme">Explique ton problème</a></li>
+            <li><a href="#realisations">Réalisations</a></li>
+            <li><a href="#avis">Avis</a></li>
+            <li><a href="#rendez-vous">Rendez-vous</a></li>
+          </ul>
+        </nav>
+        <div>
+          <h2>L'atelier</h2>
+          <ul>
+            <li><a href="tel:+33659276603">06 59 27 66 03</a></li>
+            <li>Sartrouville (78)</li>
+            <li>[Horaires à compléter]</li>
+          </ul>
+        </div>
+        <nav aria-labelledby="pied-legal">
+          <h2 id="pied-legal">Informations légales</h2>
+          <ul>
+            <li><a href="mentions-legales.html">Mentions légales</a></li>
+            <li><a href="conditions-utilisation.html">Conditions d'utilisation</a></li>
+            <li><a href="confidentialite.html">Confidentialité</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="pied__bas">
+        <p>© 2027 LS Custom. Tous droits réservés.</p>
+        <p>Aucun cookie publicitaire, aucun traceur.</p>
+      </div>
+    </div>
+  </footer>
+
+  <dialog class="fenetre" aria-labelledby="titre-avis" data-avis-fenetre>
+    <form data-avis-formulaire novalidate>
+      <h2 id="titre-avis">Ton avis</h2>
+      <fieldset class="note">
+        <legend>Ta note</legend>
+        <div data-notes></div>
+      </fieldset>
+      <label class="champ"><span>Ton prénom</span><input name="prenom" type="text" autocomplete="given-name" maxlength="40" required></label>
+      <label class="champ"><span>Ton avis</span><textarea name="texte" rows="4" maxlength="600" required></textarea></label>
+      <p class="erreur" role="alert" data-avis-erreur></p>
+      <div class="fenetre__actions">
+        <button class="bouton bouton--contour" type="button" data-avis-fermer>Annuler</button>
+        <button class="bouton" type="submit">Envoyer</button>
+      </div>
+    </form>
+    <div hidden data-avis-merci>
+      <h2>Merci !</h2>
+      <p>Ce site est une démonstration : ton avis n'a pas été enregistré. Sur le vrai site, il apparaîtra après validation.</p>
+      <button class="bouton" type="button" data-avis-fermer>Fermer</button>
+    </div>
+  </dialog>
+
+  <noscript><p class="sans-js">Active JavaScript pour voir les tarifs et prendre rendez-vous, ou appelle le 06 59 27 66 03.</p></noscript>
+  <script src="assets/vendor/lenis.min.js" defer></script>
+  <script type="module" src="assets/js/main.js"></script>
+</body>
+</html>

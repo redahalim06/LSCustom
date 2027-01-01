@@ -1,0 +1,45 @@
+/* Valeurs de la charte graphique (docs/CHARTE-GRAPHIQUE.md) */
+@font-face {
+  font-family: "Manrope";
+  src: url("../fonts/manrope.woff2") format("woff2");
+  font-weight: 200 800;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Archivo";
+  src: url("../fonts/archivo.woff2") format("woff2");
+  font-weight: 100 900;
+  font-stretch: 62% 125%;
+  font-display: swap;
+}
+
+:root {
+  --graphite: #161618;
+  --graphite-clair: #252527;
+  --blanc-casse: #F4F3F1;
+  --blanc: #FFFFFF;
+  --cuivre: #9C6743;
+  --cuivre-fonce: #8A5A3A;
+  --cuivre-lumiere: #B9805A;
+  --gris-texte: #6A6763;
+  --gris-texte-clair: #BDB9B4;
+  --gris-trait: #77736E;
+  --sable: #E7E4E0;
+  --filet: #DEDBD7;
+  --erreur: #8F3A30;
+  --erreur-sombre: #F0B5AC;
+
+  --police: "Manrope", Arial, sans-serif;
+  --police-logo: "Archivo", Arial, sans-serif;
+
+  --largeur: 1240px;
+  --marge: 28px;
+  --section: clamp(72px, 9vw, 128px);
+  --rayon-image: 20px;
+  --rayon-choix: 12px;
+  --rayon-bouton: 99px;
+
+  --courbe: cubic-bezier(0.22, 1, 0.36, 1);
+  --duree-survol: 0.2s;
+  --duree-apparition: 0.6s;
+}

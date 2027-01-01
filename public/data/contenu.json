@@ -1,0 +1,35 @@
+{
+  "exemple": true,
+  "categories": [
+    { "id": "pneus", "nom": "Pneus", "vue": "Gros plan sur le pneu avant", "prestations": [
+      { "nom": "Crevaison, chambre à air", "prix": 25 },
+      { "nom": "Montage pneu plein", "prix": 40 },
+      { "nom": "Montage tubeless", "prix": 45 },
+      { "nom": "Roue voilée", "prix": 30 } ] },
+    { "id": "freins", "nom": "Freins", "vue": "Gros plan sur le disque de frein", "prestations": [
+      { "nom": "Réglage des freins", "prix": 15 },
+      { "nom": "Plaquettes", "prix": 25 },
+      { "nom": "Disque", "prix": 35 },
+      { "nom": "Câble et gaine", "prix": 20 } ] },
+    { "id": "electrique", "nom": "Électrique", "vue": "Gros plan sur l'écran et le guidon", "prestations": [
+      { "nom": "Diagnostic de panne", "prix": 20 },
+      { "nom": "Port de charge", "prix": 35 },
+      { "nom": "Écran", "prix": 50 },
+      { "nom": "Batterie", "prix": null } ] },
+    { "id": "custom", "nom": "Custom et prépa", "vue": "Gros plan sur le plateau LS Custom", "prestations": [
+      { "nom": "Éclairage LED", "prix": 45 },
+      { "nom": "Guidon et poignées", "prix": 25 },
+      { "nom": "Habillage du plateau", "prix": 40 },
+      { "nom": "Prépa complète", "prix": null } ] }
+  ],
+  "symptomes": ["Ne s'allume plus", "N'avance plus", "Freine mal", "Bruit bizarre", "Batterie faible", "Pneu à plat"],
+  "realisations": [
+    { "image": "assets/img/realisation-complete.webp", "titre": "Exemple : prépa complète", "description": "Trottinette noire et cuivre vue de l'arrière" },
+    { "image": "assets/img/realisation-plateau.webp", "titre": "Exemple : plateau custom et LED", "description": "Plateau marqué LS Custom avec bande lumineuse" }
+  ],
+  "avis": [
+    { "exemple": true, "texte": "Ici, le texte laissé par un vrai client, avec son prénom et sa note.", "reponse": "Ici, la réponse de l'atelier." }
+  ],
+  "moments": ["Matin", "Après-midi", "Soir"],
+  "joursFermes": [0]
+}

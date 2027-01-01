@@ -1,6 +1,6 @@
 # LS Custom : architecture du site
 
-Version 1, 1er janvier 2027. À valider avant de coder.
+Version 1, 1er janvier 2027. Validée le jour même.
 
 ## 1. Le plan en deux phases
 
@@ -24,9 +24,10 @@ La phase 1 est construite pour que la phase 2 se branche dessus sans refaire le 
 ## 3. Les dossiers
 
 ```
-ls-custom/
+LSCustom/
 ├── README.md                  comment lancer et modifier le site
 ├── .gitignore
+├── .github/workflows/pages.yml   met public/ en ligne à chaque envoi
 ├── .env.example               modèle des réglages secrets (phase 2)
 ├── docs/
 │   ├── ARCHITECTURE.md
@@ -46,14 +47,20 @@ ls-custom/
 │       │   ├── sections.css   chaque partie de l'accueil
 │       │   └── legal.css      pages légales
 │       ├── js/
-│       │   ├── main.js        démarre tout
-│       │   ├── api.js         lit les données (fichier en phase 1, serveur en phase 2)
-│       │   ├── scroll.js      scroll doux et apparitions
-│       │   ├── montage.js     la trottinette qui se monte au scroll
-│       │   ├── tarifs.js      catégories, zoom, sélection, total
-│       │   ├── probleme.js    « explique ton problème »
-│       │   ├── rendezvous.js  le formulaire
-│       │   └── avis.js
+│       │   ├── main.js          démarre tout
+│       │   ├── api.js           lit les données (fichier en phase 1, serveur en phase 2)
+│       │   ├── etat.js          ce que le client a choisi, partagé entre les sections
+│       │   ├── entete.js        menu du haut
+│       │   ├── scroll.js        scroll doux et apparitions
+│       │   ├── suite-images.js  charge les images d'animation
+│       │   ├── montage.js       la trottinette qui se monte au scroll
+│       │   ├── zoom.js          la caméra des tarifs
+│       │   ├── tarifs.js        catégories, sélection, total
+│       │   ├── probleme.js      « explique ton problème »
+│       │   ├── rendezvous.js    le formulaire
+│       │   ├── galerie.js       les réalisations
+│       │   ├── avis.js
+│       │   └── outils.js        petites fonctions partagées
 │       ├── img/               images fixes et images d'animation
 │       ├── fonts/
 │       └── vendor/            Lenis
@@ -116,7 +123,7 @@ Pas de bandeau cookies : le site n'utilise aucun traceur.
 
 ## 8. GitHub et le lien public
 
-- Le lien serait `https://redahalim06.github.io/ls-custom/`, mis à jour à chaque modification.
+- Le lien serait `https://redahalim06.github.io/LSCustom/`, mis à jour à chaque modification.
 - Avec un compte GitHub gratuit, ce lien demande un dépôt **public** ([documentation GitHub](https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site)). Le code et son numéro de téléphone seraient donc visibles par ceux qui tombent dessus.
 - Pour protéger la surprise, le site demandera à Google de ne pas l'afficher dans les résultats jusqu'au lancement.
 - GitHub n'affiche que des pages fixes. C'est parfait pour la phase 1. Le backend de la phase 2 aura besoin d'un autre hébergeur.
